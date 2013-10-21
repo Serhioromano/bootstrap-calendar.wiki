@@ -1,1 +1,1 @@
-This is peace of crap doesn't work!!! WTF: Uncaught Error: Calendar: Events load URL is not set??????
+Welcome to the bootstrap-calendar wiki!
