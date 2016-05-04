@@ -10,7 +10,7 @@ Why did I start this project? Well, I believe there are no good full view calend
 ##Resources##
 *     Introduction
 *     How to use
-*     Options
+*     [Options](https://github.com/Serhioromano/bootstrap-calendar/wiki/Options)
 *     API
 *     Examples
 *     Customize
