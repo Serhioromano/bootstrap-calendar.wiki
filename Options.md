@@ -1,0 +1,63 @@
+## Options ##
+
+### General Options ###
+* `day`: _Date_. The initial date for the calendar. Can be `now` or `YYYY-mm-dd` format. **Default**: `'now'`
+* `first_day`: _Integer_. First day of week. `1` for monday. Else, sunday is first day. **Default**: `2`
+* `view`: _String_. Initial view for calendar. Can be `year`, `month`, `week`, `day`. **Default**: `'month'`
+* `width`: _String_. Width of the calendar. **Default**: `'100%'`
+* `tooltip_container`: _String_. Tooltip container option from Bootstrap. More info: [Tooltips](http://getbootstrap.com/javascript/#tooltips). **Default**: `'body'`
+* `weekbox`: _Boolean_. Enables the weekbox on month view. **Default**: `true`
+* `display_week_number`: _Boolean_. Enables the week number on weekbox. **Default**: `true`
+* `events_source`: _Array, Function or String_. That's the source for the events. More info for that option
+* `events_cache`: _Boolean_. Enables the event cache. Useful if response is not constrained by date. **Default**: `false`
+
+### Time Options ###
+* `format12`: _Boolean_. Set time format to 12 hours on views. **Default**: `false`
+* `am_suffix`: _String_. Set a suffix for AM hours if `format12` is enabled. **Default**: `'AM'`
+* `pm_suffix`: _String_. Set a suffix for PM hours if `format12` is enabled. **Default**: `'PM'`
+* `time_start`:_String_. Set the first time that is showed on week day. **Default**: `'06:00'`
+* `time_end`:_String_. Set the last time that is showed on day view. **Default**: `'22:00'`
+* `time_split`: _Integer_. Set the minutes split on day view. **Default**: `30`
+
+### Templates ###
+* `tmpl_path`: _String_. Path to the public templates. Should end with `/`. **Default**: `tmpls/`
+* `tmpl_cache`: _Boolean_. Enable or disable the templates cache. **Default**: `true`
+
+### Modal Options ###
+* `modal`: _String or null_. ID of the element of modal window. If set, events URLs will be opened in modal windows. **Default**: `null`
+* `modal_type`: _String_. Modal handling type. Can be `iframe`, `ajax` or `template`. **Default**: `'iframe'`
+* `modal_title`: _Function_. Function to set the modal title. Will be passed with event as a parameter. **Default**: `null`
+
+### Holidays ###
+* `merge_holidays`: _Boolean_. Enables or disable the holidays. **Default**: `false`
+* `holidays`: _Array_. Set the different holidays. **Defaults**: depend of the language file
+
+```javascript
+    holidays: {
+        // January 1
+        '01-01': "New Year's Day",
+        // Third (+3*) Monday (1) in January (01)
+        '01+3*1': "Birthday of Dr. Martin Luther King, Jr.",
+        // Third (+3*) Monday (1) in February (02)
+        '02+3*1': "Washington's Birthday",
+        // Last (-1*) Monday (1) in May (05)
+        '05-1*1': "Memorial Day",
+        // July 4
+        '04-07': "Independence Day",
+        // First (+1*) Monday (1) in September (09)
+        '09+1*1': "Labor Day",
+        // Second (+2*) Monday (1) in October (10)
+        '10+2*1': "Columbus Day",
+        // November 11
+        '11-11': "Veterans Day",
+        // Fourth (+4*) Thursday (4) in November (11)
+        '11+4*4': "Thanksgiving Day",
+        // December 25
+        '25-12': "Christmas"
+    } 
+```
+
+
+
+
+    
