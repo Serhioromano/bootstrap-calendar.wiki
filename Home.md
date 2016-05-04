@@ -14,7 +14,7 @@ Why did I start this project? Well, I believe there are no good full view calend
 *     API
 *     Examples
 *     Customize
-*     Common errors
+*     [Common errors](https://github.com/Serhioromano/bootstrap-calendar/wiki/Common-errors)
 
 
 ##Features##
