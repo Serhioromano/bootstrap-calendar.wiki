@@ -7,6 +7,7 @@
 * `tooltip_container`: _String_. Tooltip container option from Bootstrap. More info: [Tooltips](http://getbootstrap.com/javascript/#tooltips). **Default**: `'body'`
 * `weekbox`: _Boolean_. Enables the weekbox on month view. **Default**: `true`
 * `display_week_number`: _Boolean_. Enables the week number on weekbox. **Default**: `true`
+* `week_numbers_iso_8601`: _Boolean_. Enables the iso 8601 for week number. **Default**: `false`
 * `events_source`: _Array, Function or String_. That's the source for the events. More info for that option
 * `events_cache`: _Boolean_. Enables the event cache. Useful if response is not constrained by date. **Default**: `false`
 
@@ -21,6 +22,45 @@
 ### Templates ###
 * `tmpl_path`: _String_. Path to the public templates. Should end with `/`. **Default**: `tmpls/`
 * `tmpl_cache`: _Boolean_. Enable or disable the templates cache. **Default**: `true`
+* `views`: _Array_. Enables or disable diferents views. **Default**:
+```javascript
+views: {
+			year: {
+				slide_events: 1,
+				enable: 1
+			},
+			month: {
+				slide_events: 1,
+				enable: 1
+			},
+			week: {
+				enable: 1
+			},
+			day: {
+				enable: 1
+			}
+		}
+```
+* `classes`: _Array_. Class attribute for diferent elements. **Default**:
+```javascript
+classes: {
+			months: {
+				inmonth: 'cal-day-inmonth',
+				outmonth: 'cal-day-outmonth',
+				saturday: 'cal-day-weekend',
+				sunday: 'cal-day-weekend',
+				holidays: 'cal-day-holiday',
+				today: 'cal-day-today'
+			},
+			week: {
+				workday: 'cal-day-workday',
+				saturday: 'cal-day-weekend',
+				sunday: 'cal-day-weekend',
+				holidays: 'cal-day-holiday',
+				today: 'cal-day-today'
+			}
+		}
+```
 
 ### Modal Options ###
 * `modal`: _String or null_. ID of the element of modal window. If set, events URLs will be opened in modal windows. **Default**: `null`
