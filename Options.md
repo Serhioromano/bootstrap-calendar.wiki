@@ -1,4 +1,3 @@
-## Options ##
 
 ### General Options ###
 * `day`: _Date_. The initial date for the calendar. Can be `now` or `YYYY-mm-dd` format. **Default**: `'now'`
