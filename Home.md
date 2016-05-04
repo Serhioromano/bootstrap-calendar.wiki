@@ -13,6 +13,7 @@ Why did I start this project? Well, I believe there are no good full view calend
 *     Options
 *     API
 *     Examples
+*     Customize
 *     Common errors
 
 
