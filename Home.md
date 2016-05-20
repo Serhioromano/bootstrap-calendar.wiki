@@ -13,7 +13,7 @@ Why did I start this project? Well, I believe there are no good full view calend
 *     [Options](https://github.com/Serhioromano/bootstrap-calendar/wiki/Options)
 *     API
 *     Examples
-*     Customize
+*     Customize [Weektime](https://github.com/Serhioromano/bootstrap-calendar/wiki/Weektime)
 *     [Common errors](https://github.com/Serhioromano/bootstrap-calendar/wiki/Common-errors)
 
 
