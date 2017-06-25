@@ -25,41 +25,41 @@
 * `views`: _Array_. Enables or disable diferents views. **Default**:
 ```javascript
 views: {
-			year: {
-				slide_events: 1,
-				enable: 1
-			},
-			month: {
-				slide_events: 1,
-				enable: 1
-			},
-			week: {
-				enable: 1
-			},
-			day: {
-				enable: 1
-			}
-		}
+    year: {
+        slide_events: 1,
+        enable: 1
+    },
+    month: {
+        slide_events: 1,
+        enable: 1
+    },
+    week: {
+        enable: 1
+    },
+    day: {
+        enable: 1
+    }
+}
 ```
 * `classes`: _Array_. Class attribute for diferent elements. **Default**:
 ```javascript
 classes: {
-			months: {
-				inmonth: 'cal-day-inmonth',
-				outmonth: 'cal-day-outmonth',
-				saturday: 'cal-day-weekend',
-				sunday: 'cal-day-weekend',
-				holidays: 'cal-day-holiday',
-				today: 'cal-day-today'
-			},
-			week: {
-				workday: 'cal-day-workday',
-				saturday: 'cal-day-weekend',
-				sunday: 'cal-day-weekend',
-				holidays: 'cal-day-holiday',
-				today: 'cal-day-today'
-			}
-		}
+    months: {
+        inmonth: 'cal-day-inmonth',
+        outmonth: 'cal-day-outmonth',
+        saturday: 'cal-day-weekend',
+        sunday: 'cal-day-weekend',
+        holidays: 'cal-day-holiday',
+        today: 'cal-day-today'
+    },
+    week: {
+        workday: 'cal-day-workday',
+        saturday: 'cal-day-weekend',
+        sunday: 'cal-day-weekend',
+        holidays: 'cal-day-holiday',
+        today: 'cal-day-today'
+    }
+}
 ```
 
 ### Modal Options ###
