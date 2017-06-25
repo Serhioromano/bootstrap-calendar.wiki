@@ -1,7 +1,7 @@
 # Bootstrap Calendar
 
 A Full view calendar based on Twitter Bootstrap. Please try the [demo](http://bootstrap-calendar.eivissapp.com)
-![Bootstrap Calendar](https://camo.githubusercontent.com/65b7c8ce1d47f321f7dae8cdfae7f96db09c9580/687474703a2f2f73657268696f726f6d616e6f2e73332e616d617a6f6e6177732e636f6d2f6769746875622f62732d63616c656e6461722e706e67)
+![Bootstrap Calendar animated preview](https://img15.hostingpics.net/pics/187341animatedpreview.gif)
 
 ## Why?
 
