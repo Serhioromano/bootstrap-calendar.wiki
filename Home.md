@@ -11,6 +11,7 @@ Why did I start this project? Well, I believe there are no good full view calend
 ## Resources
 
 * Introduction
+* Getting started
 * How to use
 * [Options](https://github.com/Serhioromano/bootstrap-calendar/wiki/Options)
 * API
