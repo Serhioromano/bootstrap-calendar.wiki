@@ -1,10 +1,28 @@
+:construction: This page is under construction, some content may be unusable.
+
+# Table of contents
+
+- [Dependencies](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#dependencies)
+- [Download](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#download)
+    - [Install with Bower](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#install-with-bower)
+        - [Step 1 : Install NodeJS](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-1--install-nodejs)
+        - [Step 2 : Install NPM](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-2--install-npm)
+        - [Step 3 : Install Bower](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-3--install-bower)
+        - [Step 4 : Install Bootstrap Calendar](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-4--install-bootstrap-calendar)
+        - [Step 5 : List files you need to include in your document](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-5--list-files-you-need-to-include-in-your-document)
+    - [Install with Composer](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#install-with-composer)
+- [Usage](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#usage)
+    - [Step 1 : Include files in your document](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-1--include-files-in-your-document)
+    - [Step 2 : Render the default calendar](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-2--render-the-default-calendar)
+    - [Step 3 : Check if it works](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started#step-3--check-if-it-works)
+
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+
 # Download
 
 :information_source: You can set up an instance of the calendar in various way, each one appealing to a different skill level and use case. Read through to see what suits your particular needs.
 
 :warning: commands are given for Ubuntu, they may not be appropriate for all Linux distributions. If one of them doesn't work, feel free to search with your favourite search engine how to do the described step with your own distribution.
-
-:construction: This page is under construction, some content may be unusable.
 
 ![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
