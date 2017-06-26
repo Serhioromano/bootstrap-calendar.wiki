@@ -6,6 +6,8 @@
 
 :construction: This page is under construction, some content may be unusable.
 
+![separator](https://img15.hostingpics.net/pics/703038separator.png)
+
 ## Install with Bower
 ### Step 1 : Install NodeJS
 e.G. for Ubuntu
@@ -29,11 +31,17 @@ sudo npm install -g bower
 
 :construction:
 
+![separator](https://img15.hostingpics.net/pics/703038separator.png)
+
 ## Install with Composer
 :construction: 
 
+![separator](https://img15.hostingpics.net/pics/703038separator.png)
+
 # Dependencies
 :construction: 
+
+![separator](https://img15.hostingpics.net/pics/703038separator.png)
 
 # Usage
 :construction: 
