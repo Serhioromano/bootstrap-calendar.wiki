@@ -122,11 +122,11 @@ e.G.
 ### Step 8 : Check if it works
 Go to your favourite web browser and check your page. It should display the default calendar:
 
-![Default calendar in your web browser](https://img15.hostingpics.net/pics/490441defaultcalendarlocal.png)
+![Default calendar in your web browser](https://img15.hostingpics.net/pics/940533defaultcalendarlocal.png)
 
 :information_source: If the calendar does not work, please open the browser console by tapping `F12` to see what's the problem and check the [common errors page](https://github.com/Serhioromano/bootstrap-calendar/wiki/Common-errors).
 
-![separator](https://img15.hostingpics.net/pics/940533defaultcalendarlocal.png)
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
 ## Install with Composer
 :construction: 
