@@ -84,24 +84,24 @@ e.G.
         <!-- ******************************* -->
         <!-- ************ jQuery *********** -->
         <!-- ******************************* -->
-        <script src="/path/to/bower_components/jquery/dist/jquery.js"></script>
+        <script src="/path/to/libraries/jquery/dist/jquery.js"></script>
 
         <!-- ******************************* -->
         <!-- ********** Bootstrap ********** -->
         <!-- ******************************* -->
         <!-- ****** depends on jQuery ****** -->
         <!-- ******************************* -->
-        <script src="/path/to/bower_components/bootstrap/dist/js/bootstrap.js"></script>
+        <script src="/path/to/libraries/bootstrap/dist/js/bootstrap.js"></script>
 
         <!-- ******************************* -->
         <!-- ********* Underscore ********** -->
         <!-- ******************************* -->
-        <script type="text/javascript" src="/path/to/bower_components/underscore/underscore.js"></script>
+        <script type="text/javascript" src="/path/to/libraries/underscore/underscore.js"></script>
 
         <!-- ******************************* -->
         <!-- *********** Moment ************ -->
         <!-- ******************************* -->
-    	<script type="text/javascript" src="/path/to/bower_components/moment/moment.js"></script>
+    	<script type="text/javascript" src="/path/to/libraries/moment/moment.js"></script>
 
         <!-- ******************************* -->
         <!-- ********** Calendar *********** -->
@@ -109,8 +109,8 @@ e.G.
         <!-- **** depends on Underscore **** -->
         <!-- ****** depends on Moment ****** -->
         <!-- ******************************* -->
-        <link rel="stylesheet" href="/path/to/bower_components/bootstrap-calendar/css/calendar.css">
-    	<script type="text/javascript" src="/path/to/bower_components/bootstrap-calendar/js/calendar.js"></script>
+        <link rel="stylesheet" href="/path/to/libraries/bootstrap-calendar/css/calendar.css">
+    	<script type="text/javascript" src="/path/to/libraries/bootstrap-calendar/js/calendar.js"></script>
 </head>
 [...]
 ```
@@ -141,7 +141,7 @@ e.G.
                     "end": moment().add(3, 'days').valueOf() // Now + 3 days in milliseconds
                 },
             ],
-            tmpl_path: "/path/to/bower_components/bootstrap-calendar/calendar/tmpls/"
+            tmpl_path: "/path/to/libraries/bootstrap-calendar/calendar/tmpls/"
         });
     </script>
 </body>
