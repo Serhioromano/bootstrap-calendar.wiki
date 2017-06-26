@@ -11,12 +11,12 @@ Why did I start this project? Well, I believe there are no good full view calend
 ## Resources
 
 * Introduction
-* Getting started
+* [Getting started](https://github.com/Serhioromano/bootstrap-calendar/wiki/Getting-started)
 * How to use
 * [Options](https://github.com/Serhioromano/bootstrap-calendar/wiki/Options)
 * API
 * Examples
-* Customize [Weektime](https://github.com/Serhioromano/bootstrap-calendar/wiki/Weektime)
+* [Customize Weektime](https://github.com/Serhioromano/bootstrap-calendar/wiki/Weektime)
 * [Common errors](https://github.com/Serhioromano/bootstrap-calendar/wiki/Common-errors)
 
 ## Features
