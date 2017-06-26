@@ -42,7 +42,21 @@ e.G. for Ubuntu
 bower list --path
 ```
 
-### Step 6 : Include files in your document
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+
+## Install with Composer
+:construction: 
+
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+
+# Dependencies
+:construction: 
+
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+
+# Usage
+
+## Step 1 : Include files in your document
 e.G.
 ```html
 <!DOCTYPE html>
@@ -83,7 +97,7 @@ e.G.
 [...]
 ```
 
-### Step 7 : Render the default calendar
+## Step 2 : Render the default calendar
 e.G.
 ```html
 <body>
@@ -119,24 +133,9 @@ e.G.
 
 :warning: Bootstrap Calendar works only with web paths, not locals ones. Be sure to use a web server (Apache, nginx, PHP built-in server, Symfony built-in server...) if you want to use it.
 
-### Step 8 : Check if it works
+## Step 3 : Check if it works
 Go to your favourite web browser and check your page. It should display the default calendar:
 
 ![Default calendar in your web browser](https://img15.hostingpics.net/pics/940533defaultcalendarlocal.png)
 
 :information_source: If the calendar does not work, please open the browser console by tapping `F12` to see what's the problem and check the [common errors page](https://github.com/Serhioromano/bootstrap-calendar/wiki/Common-errors).
-
-![separator](https://img15.hostingpics.net/pics/112401separator2.png)
-
-## Install with Composer
-:construction: 
-
-![separator](https://img15.hostingpics.net/pics/112401separator2.png)
-
-# Dependencies
-:construction: 
-
-![separator](https://img15.hostingpics.net/pics/112401separator2.png)
-
-# Usage
-:construction: 
