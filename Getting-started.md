@@ -19,7 +19,15 @@
 ![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
 # Dependencies
-:construction: 
+:information_source: Bootstrap Calendar depends on several libraries. Please be sure to include them.
+
+Library | Dependencies | Inclusion order
+------------ | ------------- | -------------
+[**jQuery**](https://jquery.com) | Bootstrap depends on jQuery and Bootstrap Calendar depends on Bootstrap | Include JQuery before Bootstrap and Bootstrap calendar
+[**Bootstrap**](http://getbootstrap.com) | Bootstrap Calendar depends on Bootstrap |  Include Bootstrap before Bootstrap Calendar
+[**Underscore**](http://underscorejs.org) | Bootstrap Calendar use Underscore to render its templates (year/month/week/day views) | Include Underscore before Bootstrap Calendar 
+[**Moment**](https://momentjs.com) | Bootstrap Calendar use Moment to convert dates | Include Moment before Bootstrap Calendar
+[**Bootstrap Calendar**](http://bootstrap-calendar.eivissapp.com) | The component itself | Include it before using it in JavaScript
 
 ![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
