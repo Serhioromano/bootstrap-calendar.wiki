@@ -18,6 +18,11 @@
 
 ![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
+# Dependencies
+:construction: 
+
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+
 # Download
 
 :information_source: You can set up an instance of the calendar in various way, each one appealing to a different skill level and use case. Read through to see what suits your particular needs.
@@ -63,11 +68,6 @@ bower list --path
 ![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
 ## Install with Composer
-:construction: 
-
-![separator](https://img15.hostingpics.net/pics/112401separator2.png)
-
-# Dependencies
 :construction: 
 
 ![separator](https://img15.hostingpics.net/pics/112401separator2.png)
