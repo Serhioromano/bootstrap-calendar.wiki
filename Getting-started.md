@@ -6,7 +6,7 @@
 
 :construction: This page is under construction, some content may be unusable.
 
-![separator](https://img15.hostingpics.net/pics/703038separator.png)
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
 ## Install with Bower
 ### Step 1 : Install NodeJS
@@ -31,17 +31,17 @@ sudo npm install -g bower
 
 :construction:
 
-![separator](https://img15.hostingpics.net/pics/703038separator.png)
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
 ## Install with Composer
 :construction: 
 
-![separator](https://img15.hostingpics.net/pics/703038separator.png)
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
 # Dependencies
 :construction: 
 
-![separator](https://img15.hostingpics.net/pics/703038separator.png)
+![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
 # Usage
 :construction: 
