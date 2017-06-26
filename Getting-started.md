@@ -29,7 +29,7 @@
 
 :warning: commands are given for Ubuntu, they may not be appropriate for all Linux distributions. If one of them doesn't work, feel free to search with your favourite search engine how to do the described step with your own distribution.
 
-![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+![separator](https://img15.hostingpics.net/pics/626613separatorlevel2.png)
 
 ## Install with Bower
 ### Step 1 : Install NodeJS
@@ -65,7 +65,7 @@ e.G. for Ubuntu
 bower list --path
 ```
 
-![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+![separator](https://img15.hostingpics.net/pics/626613separatorlevel2.png)
 
 ## Install with Composer
 :construction: 
