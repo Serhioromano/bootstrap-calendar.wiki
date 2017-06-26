@@ -29,7 +29,102 @@ sudo npm install -g bower
 
 :information_source: if you encounter the error `/usr/bin/env: node: No such file or directory`, please, follow this link: [node: No such file or directory :link:](https://stackoverflow.com/questions/21491996/installing-bower-on-ubuntu).
 
-:construction:
+### Step 4 : Install Bootstrap Calendar
+e.G. for Ubuntu
+```bash
+cd /path/to/the/wanted/location
+bower install bootstrap-calendar
+```
+
+### Step 5 : List files you need to include in your document
+e.G. for Ubuntu
+```bash
+bower list --path
+```
+
+### Step 6 : Include files in your document
+e.G.
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <!-- ------------------------------- -->
+        <!-- ------------ jQuery ----------- -->
+        <!-- ------------------------------- -->
+        <script src="/path/to/bower_components/jquery/dist/jquery.js"></script>
+
+        <!-- ------------------------------- -->
+        <!-- ---------- Bootstrap ---------- -->
+        <!-- ------------------------------- -->
+        <!-- ------ depends on jQuery ------ -->
+        <!-- ------------------------------- -->
+        <script src="/path/to/bower_components/bootstrap/dist/js/bootstrap.js"></script>
+
+        <!-- ------------------------------- -->
+        <!-- --------- Underscore ---------- -->
+        <!-- ------------------------------- -->
+        <script type="text/javascript" src="/path/to/bower_components/underscore/underscore.js"></script>
+
+        <!-- ------------------------------- -->
+        <!-- ----------- Moment ------------ -->
+        <!-- ------------------------------- -->
+    	<script type="text/javascript" src="/path/to/bower_components/moment/moment.js"></script>
+
+        <!-- ------------------------------- -->
+        <!-- ---------- Calendar ----------- -->
+        <!-- ------------------------------- -->
+        <!-- ---- depends on Underscore ---- -->
+        <!-- ------ depends on Moment ------ -->
+        <!-- ------------------------------- -->
+        <link rel="stylesheet" href="/path/to/bower_components/bootstrap-calendar/css/calendar.css">
+    	<script type="text/javascript" src="/path/to/bower_components/bootstrap-calendar/js/calendar.js"></script>
+</head>
+[...]
+```
+
+### Step 7 : Render the default calendar
+e.G.
+```html
+<body>
+    <div id="calendar"></div>
+
+    <script type="text/javascript">
+        var calendar = $('#calendar').calendar({
+            events_source: [
+                {
+                    "id": 1,
+                    "title": "Event 1",
+                    "url": "http://example.com",
+                    "class": "event-important",
+                    "start": moment().valueOf(), // Now in milliseconds
+                    "end": moment().add(2, 'days').valueOf() // Now + 2 days in milliseconds
+                },
+                {
+                    "id": 2,
+                    "title": "Event 2",
+                    "url": "http://example.com",
+                    "class": "event-default",
+                    "start": moment().add(1, 'days').valueOf(), // Now + 1 day in milliseconds
+                    "end": moment().add(3, 'days').valueOf() // Now + 3 days in milliseconds
+                },
+            ],
+            tmpl_path: "/path/to/bower_components/bootstrap-calendar/calendar/tmpls/"
+        });
+    </script>
+</body>
+```
+
+:warning: Be sure to set the path to templates using `tmpl_path` option.
+
+:warning: Bootstrap Calendar works only with web paths, not locals ones. Be sure to use a web server (Apache, nginx, PHP built-in server, Symfony built-in server...) if you want to use it.
+
+### Step 8 : Check if it works
+Go to your favourite web browser and check your page. It should display the default calendar:
+
+![Default calendar in your web browser](https://img15.hostingpics.net/pics/490441defaultcalendarlocal.png)
+
+:information_source: If the calendar does not work, please open the browser console by tapping `F12` to see what's the problem and check the [common errors page](https://github.com/Serhioromano/bootstrap-calendar/wiki/Common-errors).
 
 ![separator](https://img15.hostingpics.net/pics/112401separator2.png)
 
