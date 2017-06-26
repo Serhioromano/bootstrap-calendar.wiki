@@ -126,7 +126,7 @@ Go to your favourite web browser and check your page. It should display the defa
 
 :information_source: If the calendar does not work, please open the browser console by tapping `F12` to see what's the problem and check the [common errors page](https://github.com/Serhioromano/bootstrap-calendar/wiki/Common-errors).
 
-![separator](https://img15.hostingpics.net/pics/112401separator2.png)
+![separator](https://img15.hostingpics.net/pics/940533defaultcalendarlocal.png)
 
 ## Install with Composer
 :construction: 
