@@ -6,7 +6,7 @@ Option | Type | Description | Default value
 `first_day` | *Integer* | First day of the week. `1` for monday. Otherwise, sunday is first day. | `2`
 `view` | *String* | Initial view for the calendar. Can be `'year'`, `'month'`, `'week'` or `'day'` | `'month'`
 `width` | *String* | Width of the calendar. | `'100%'`
-`tooltip_container` | *String* | Tooltip container option from Bootstrap. For more information: [Tooltips](http://getbootstrap.com/javascript/#tooltips | `'body'`
+`tooltip_container` | *String* | Tooltip container option from Bootstrap. For more information: [Tooltips](http://getbootstrap.com/javascript/#tooltips) | `'body'`
 `weekbox` | *Boolean* | Enable the weekbox on month view. | `true`
 `display_week_number` | *Boolean* | Enable the week number on weekbox. | `true`
 `week_numbers_iso_8601` | *Boolean* | Enable the ISO 8601 for week number. | `false`
