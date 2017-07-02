@@ -14,12 +14,14 @@ Option | Type | Description | Default value
 `events_cache` | Boolean | Enable the event cache. Useful for example if the response do not depend of dates. | `false`
 
 ### Time Options ###
-* `format12`: _Boolean_. Set time format to 12 hours on views. **Default**: `false`
-* `am_suffix`: _String_. Set a suffix for AM hours if `format12` is enabled. **Default**: `'AM'`
-* `pm_suffix`: _String_. Set a suffix for PM hours if `format12` is enabled. **Default**: `'PM'`
-* `time_start`:_String_. Set the first time that is showed on week day. **Default**: `'06:00'`
-* `time_end`:_String_. Set the last time that is showed on day view. **Default**: `'22:00'`
-* `time_split`: _Integer_. Set the minutes split on day view. **Default**: `30`
+Option | Type | Description | Default value
+------------ | ------------- | ------------- | ------------- 
+`format12` | *Boolean* | Set time format to 12 hours on views. | `false`
+`am_suffix` | *String* | Set a suffix for AM hours if `format12` is enabled. | `'AM'`
+`pm_suffix` | *String* | Set a suffix for PM hours if `format12` is enabled. | `'PM'`
+`time_start` | *String* | Set the first time that is showed on week day. | `'06:00'`
+`time_end` | *String* | Set the last time that is showed on day view. | `'22:00'`
+`time_split` | *Integer* | Set the minutes split on day view. | `30`
 
 ### Templates ###
 * `tmpl_path`: _String_. Path to the public templates. Should end with `/`. **Default**: `tmpls/`
