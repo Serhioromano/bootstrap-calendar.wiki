@@ -1,15 +1,17 @@
 
 ### General Options ###
-* `day`: _Date_. The initial date for the calendar. Can be `now` or `YYYY-mm-dd` format. **Default**: `'now'`
-* `first_day`: _Integer_. First day of week. `1` for monday. Else, sunday is first day. **Default**: `2`
-* `view`: _String_. Initial view for calendar. Can be `year`, `month`, `week`, `day`. **Default**: `'month'`
-* `width`: _String_. Width of the calendar. **Default**: `'100%'`
-* `tooltip_container`: _String_. Tooltip container option from Bootstrap. More info: [Tooltips](http://getbootstrap.com/javascript/#tooltips). **Default**: `'body'`
-* `weekbox`: _Boolean_. Enables the weekbox on month view. **Default**: `true`
-* `display_week_number`: _Boolean_. Enables the week number on weekbox. **Default**: `true`
-* `week_numbers_iso_8601`: _Boolean_. Enables the iso 8601 for week number. **Default**: `false`
-* `events_source`: _Array, Function or String_. That's the source for the events. More info for that option
-* `events_cache`: _Boolean_. Enables the event cache. Useful if response is not constrained by date. **Default**: `false`
+Option | Type | Description | Default value
+------------ | ------------- | ------------- | ------------- 
+`day` | *Date* | The initial date for the calendar. Can be now or `YYY-mm-dd` format. | `'now'`
+`first_day` | *Integer* | First day of the week. `1` for monday. Otherwise, sunday is first day. | `2`
+`view` | *String* | Initial view for the calendar. Can be `'year'`, `'month'`, `'week'` or `'day'` | `'month'`
+`width` | *String* | Width of the calendar. | `'100%'`
+`tooltip_container` | *String* | Tooltip container option from Bootstrap. For more information: [Tooltips](http://getbootstrap.com/javascript/#tooltips | `'body'`
+`weekbox` | *Boolean* | Enable the weekbox on month view. | `true`
+`display_week_number` | *Boolean* | Enable the week number on weekbox. | `true`
+`week_numbers_iso_8601` | *Boolean* | Enable the ISO 8601 for week number. | `false`
+`events_source` | *Array* or *Function* or *String* | Source of the calendar events. TODO: add link to Events page | `null`
+`events_cache` | Boolean | Enable the event cache. Useful for example if the response do not depend of dates. | `false`
 
 ### Time Options ###
 * `format12`: _Boolean_. Set time format to 12 hours on views. **Default**: `false`
