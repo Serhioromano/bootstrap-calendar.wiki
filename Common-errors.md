@@ -22,7 +22,7 @@ var calendar = $('#calendar').calendar({
     modal: "#calendar-events-modal",
     [...]
 });
-console.debug($('#calendat-events-modal'));
+console.debug($('#calendar-events-modal')); // this should display a DOM element in the browser console
 ```
 
 **3) If your calendar initialization is not waiting for the document to be ready, the HTML of the modal should be written before the javascript**
